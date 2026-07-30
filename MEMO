@@ -26,3 +26,13 @@ PS (略)\docker-lamp> docker-compose exec mysql bash
 // docker-compose exec mysql bash 
 // bash-4.2# ls -l /root/
 // bash-4.2# mysql -uroot -p < /root/initialize.sql
+
+// 実施1リンク
+// http://localhost/get_students.php
+
+// 実施2リンク
+// http://localhost/register_form.html
+
+// 実施3リンク
+// http://localhost/get_students.php
+
